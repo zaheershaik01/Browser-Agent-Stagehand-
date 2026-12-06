@@ -1,0 +1,9 @@
+# Installed libraries and generated output.
+node_modules/
+artifacts/
+.playwright-mcp/
+playwright-mcp-output/
+npm-debug.log*
+
+# Private working settings.
+.env
